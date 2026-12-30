@@ -17,7 +17,7 @@ from face_service import (
     parse_stored_embedding,
 )
 
-VOICE_MATCH_THRESHOLD = float(os.getenv("VOICE_MATCH_THRESHOLD", "0.75"))
+VOICE_MATCH_THRESHOLD = float(os.getenv("VOICE_MATCH_THRESHOLD", "0.60"))
 TARGET_SAMPLE_RATE = 16000
 
 
