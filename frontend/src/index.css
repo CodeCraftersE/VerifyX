@@ -725,6 +725,10 @@ textarea:disabled {
   display: block;
 }
 
+.media-box video {
+  transform: scaleX(-1);
+}
+
 .media-placeholder {
   color: var(--text-tertiary);
   font-size: var(--font-size-sm);
