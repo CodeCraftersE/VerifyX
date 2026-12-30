@@ -26,8 +26,7 @@ Built as a decoupled **3-service monorepo**:
 11. [Running Locally](#running-locally)
 12. [Zero-Cost Cloud Deployment](#zero-cost-cloud-deployment)
 13. [Environment Variables Reference](#environment-variables-reference)
-14. [Documentation (`PROJECT_GUIDE.pdf`)](#documentation-project_guidepdf)
-15. [License](#license)
+14. [License](#license)
 
 ---
 
@@ -375,16 +374,6 @@ Open `http://localhost:5173`. Run backend tests anytime with `mvn -o -f backend/
 | Variable | Purpose |
 | :--- | :--- |
 | `VITE_API_BASE_URL` | Backend base URL (leave blank locally to use Vite proxy) |
-
----
-
-## Documentation (`PROJECT_GUIDE.pdf`)
-
-Full beginner-friendly architecture explanations, analogies, step-by-step walkthroughs, and viva/interview Q&A live in [`PROJECT_GUIDE.md`](./PROJECT_GUIDE.md) and compiled [`PROJECT_GUIDE.pdf`](./PROJECT_GUIDE.pdf). Regenerate the PDF anytime with:
-
-```bash
-python3 update_pdf.py
-```
 
 ---
 
