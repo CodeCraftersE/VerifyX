@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+numpy
+insightface
+onnxruntime
+torch
+librosa
+soundfile
+webrtcvad-wheels
+# Install resemblyzer with --no-deps to avoid broken Python 3.9 typing backport / C webrtcvad build
+resemblyzer
